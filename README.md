@@ -8,7 +8,7 @@ The primary function of this repository is to serve as the root domain for:
 2. **Ad Network Verification:** Hosting the `app-ads.txt` file at the root level to verify app ownership and authorize ad inventory for Google AdMob.
 
 ## Hosted URL
-The live site and privacy policy can be accessed at: [Insert your github.io URL here]
+The live site and privacy policy can be accessed at: https://lexvorax.github.io/
 
 ## Contact
 For support or inquiries regarding the applications, please contact: lexvorax@gmail.com
